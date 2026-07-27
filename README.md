@@ -88,12 +88,6 @@ GROQ_API_KEY=<your key from console.groq.com>
 
 Currently deployed on **Hugging Face Spaces** with the Groq backend (no GPU or persistent server required). A `Dockerfile` and `docker-compose.yml` are included for anyone who'd rather self-host with a local Ollama model instead.
 
-## Roadmap / ideas
-
-- [ ] Export roast as PDF/Markdown
-- [ ] Keyword gap analysis against the job description
-- [ ] Section-by-section scoring (Summary / Experience / Skills / Education)
-- [ ] Dark mode
 
 ## Credits
 
